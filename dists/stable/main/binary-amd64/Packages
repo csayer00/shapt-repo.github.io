@@ -1,0 +1,15 @@
+Package: shapt
+Version: 0.1.0-1
+Architecture: amd64
+Maintainer: Cary A Sayer <csayer0@protonmail.com>
+Installed-Size: 2900
+Homepage: https://github.com/csayer00/shapt
+Priority: optional
+Section: utils
+Filename: pool/main/s/shapt/shapt_0.1.0-1_amd64.deb
+Size: 1792680
+SHA256: 97a532f6b5dde79ba19b24aab971f1a0802cb7e7c4e5592fed619214a70cb194
+SHA1: 5312488b26b13524d536a8a97dd01969ed314d6a
+MD5sum: 98335988d7c9134b897021b43480e72a
+Description: APT if it were a shell
+

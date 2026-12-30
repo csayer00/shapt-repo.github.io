@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: shapt
+Label: shapt APT Repository
+Codename: stable
+Date: Wed, 30 Dec 2026 19:14:40 UTC
+Architectures: amd64
+Components: main
+Description: APT repository for shapt
+MD5Sum:
+ 93a15ab8ef0796ee7fa0919f044411c0 465 main/binary-amd64/Packages
+ ac08d3277ce0b94335eec29e12995297 355 main/binary-amd64/Packages.gz
+ 34e0aea7c71751bca104cf6ea0992513 116 main/binary-amd64/Release
+SHA1:
+ 9f8025a512be49e0452573598a39a6cf475682ba 465 main/binary-amd64/Packages
+ 80dbbfee9d1a936f5df0c7b7e06ce205baa42636 355 main/binary-amd64/Packages.gz
+ ee3330bcad36dc4a4a8b1b06cfac5051d2ad1305 116 main/binary-amd64/Release
+SHA256:
+ d21f2123ed027bdac631f2dacf6a565855bd8be06d78fb3b87ec200a7f3c5d15 465 main/binary-amd64/Packages
+ 98671b923b583a32dc0a8afd6350d126499ed2b9e9b8958da1821dcefddb3f81 355 main/binary-amd64/Packages.gz
+ c11849a0bcfc7cbcf00bcd196f8dd1e8058be8c6f8b85e7bd6e0277e917bfb06 116 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE9BEEtrZOXlYog1B9g2PgZCL3Us0FAms1WDIACgkQg2PgZCL3
+Us1DdA/+KqbCRZUzSqwx5vtsEQy/ibK2dwWiS6Z3hxWLgALT1L5Rs2aI1iPyKCAD
+rcNmXK7eEtjyasGpsoVaFTjGaBXWnFc9VAvjsVDSGWQsL4V9P75S4OSgl29sfA/6
+QfmLPGPozo1y1M8irpFRLZEKhRTBFtAmddYgDtTgkZmc/O/zLnCAR9PaFfap8rkr
+LNvDXXX1FzP7/g+yCQs8e/9lWymRtOZ2SuY36yuZb0JUdQgaudiH1Iv0cSDmzOrn
+1UgSHHWG8nm324Z+OSqeYn/I+VEuSw+G1I3f3pCFBVbDXnxD96fPZYTuYpUIDFHQ
+JyefXkllTr4bL3yu3dtaODdYhEwUjdvkq7H19LxqgOArQx0iNaK/b2AvrV3NUYTt
+QMCCar+LDOq/kup1wd59e23UASomajBjgeIxwY5RucdCuHZvSlBxNAsgxwAmbUrn
+EVtzPiW4T/0kOH2mgqmDh0Nc/pFLw9xF0v+Jnhk2SHv4r8aNhxzZWL3SQrY4HQc8
+fdxwMjHtaUaJj0EaHNDG3ueQgylroa0J1iTEzw+ygwmDkPsBUIRzr2QU1s9GYBfI
+qaR3u/IYSNCJROvWz5qscrfAAwZGSIQZEAut9nbPT8NUrBVlr40pJsQUM52Njbef
+YA98B0pZplV3jXEoq9ajFxqHHxbZPQWcNXG0nBx2OhShCr67ufc=
+=Xlih
+-----END PGP SIGNATURE-----

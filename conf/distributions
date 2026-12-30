@@ -1,0 +1,7 @@
+Origin: shapt
+Label: shapt APT Repository
+Codename: stable
+Architectures: amd64
+Components: main
+Description: APT repository for shapt
+SignWith: csayer0@protonmail.com

@@ -1,0 +1,5 @@
+Component: main
+Origin: shapt
+Label: shapt APT Repository
+Architecture: amd64
+Description: APT repository for shapt
